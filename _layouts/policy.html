@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="{{ page.lang | default: 'en' }}" dir="{{ page.dir | default: 'ltr' }}">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="{{ page.description | default: site.description }}">
+    <link rel="alternate" hreflang="en" href="{{ '/en/' | absolute_url }}">
+    <link rel="alternate" hreflang="ar" href="{{ '/ar/' | absolute_url }}">
+    <link rel="alternate" hreflang="x-default" href="{{ '/' | absolute_url }}">
+    <title>{{ page.title | default: site.title }}</title>
+    <style>
+      :root {
+        color-scheme: light dark;
+        --background: #faf7f2;
+        --surface: #ffffff;
+        --text: #25272d;
+        --muted: #626873;
+        --accent: #8f6e14;
+        --border: #ded8cf;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --background: #17181b;
+          --surface: #222328;
+          --text: #f5f2ed;
+          --muted: #c2c4ca;
+          --accent: #e2bd62;
+          --border: #3d3f45;
+        }
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        background: var(--background);
+        color: var(--text);
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        font-size: 17px;
+        line-height: 1.65;
+        text-align: start;
+      }
+      html[dir="rtl"] body {
+        font-family: "SF Arabic", "Noto Sans Arabic", Tahoma, "Segoe UI", sans-serif;
+        line-height: 1.8;
+        letter-spacing: 0;
+      }
+      main {
+        width: min(900px, calc(100% - 32px));
+        margin-block: 32px;
+        margin-inline: auto;
+        padding-block: clamp(24px, 5vw, 56px);
+        padding-inline: clamp(20px, 6vw, 64px);
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 18px;
+        box-shadow: 0 12px 36px rgb(0 0 0 / 8%);
+      }
+      nav {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        margin-block-end: 32px;
+        padding-block-end: 20px;
+        border-block-end: 1px solid var(--border);
+      }
+      nav a {
+        display: inline-block;
+        padding-block: 8px;
+        padding-inline: 14px;
+        border: 1px solid var(--border);
+        border-radius: 999px;
+        text-decoration: none;
+      }
+      h1, h2, h3 { line-height: 1.3; }
+      h1 { margin-block-start: 0; font-size: clamp(2rem, 6vw, 3rem); }
+      h2 { margin-block-start: 2.25rem; }
+      h3 { margin-block-start: 1.6rem; }
+      a { color: var(--accent); text-underline-offset: 3px; }
+      li + li { margin-block-start: 0.45rem; }
+      code {
+        direction: ltr;
+        unicode-bidi: isolate;
+        padding: 0.12em 0.35em;
+        border-radius: 5px;
+        background: var(--background);
+      }
+      footer {
+        margin-block-start: 48px;
+        padding-block-start: 20px;
+        border-block-start: 1px solid var(--border);
+        color: var(--muted);
+        font-size: 0.9rem;
+      }
+      @media (max-width: 600px) {
+        main {
+          width: 100%;
+          margin: 0;
+          border: 0;
+          border-radius: 0;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <nav aria-label="{% if page.lang == 'ar' %}اختيار اللغة{% else %}Language selector{% endif %}">
+        <a href="{{ '/en/' | relative_url }}" lang="en" dir="ltr" hreflang="en">English</a>
+        <a href="{{ '/ar/' | relative_url }}" lang="ar" dir="rtl" hreflang="ar">العربية</a>
+      </nav>
+      {{ content }}
+      <footer>
+        <a href="{{ '/' | relative_url }}">Private Tutor · سياسة الخصوصية</a>
+      </footer>
+    </main>
+  </body>
+</html>

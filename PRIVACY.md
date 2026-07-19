@@ -1,3 +1,12 @@
+---
+layout: policy
+title: Private Tutor Privacy Policy
+description: Privacy Policy for the Private Tutor iOS app
+lang: en
+dir: ltr
+permalink: /en/
+---
+
 # Privacy Policy for Private Tutor
 
 **Effective date:** July 19, 2026<br>
