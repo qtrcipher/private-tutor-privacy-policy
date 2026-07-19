@@ -133,4 +133,3 @@ permalink: /ar/
 **Hamam A. Alabdulla**<br>
 الدوحة، قطر<br>
 **البريد الإلكتروني:** <a dir="ltr" href="mailto:hamam@gccapp.com">hamam@gccapp.com</a>
-
