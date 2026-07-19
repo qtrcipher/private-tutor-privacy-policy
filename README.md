@@ -1,17 +1,9 @@
-# Private Tutor — Privacy Policy
+# Private Tutor Privacy Policy
 
-This repository hosts the **Privacy Policy** for the **Private Tutor** iOS app (bundle ID `com.hamam.private-tutor`).
+This public repository hosts the privacy policy for the **Private Tutor** iOS app (`com.hamam.private-tutor`).
 
-## Document
+- [View the privacy policy](https://qtrcipher.github.io/private-tutor-privacy-policy/)
+- [Read the Markdown source](./PRIVACY.md)
+- Contact: [hamam@gccapp.com](mailto:hamam@gccapp.com)
 
-- [Privacy Policy](./PRIVACY.md)
-
-## Terms of Use
-
-Private Tutor uses Apple's Standard EULA for the Terms of Use:
-
-https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
-
-## Contact
-
-For privacy-related questions: **dev.hamam@gmail.com**
+Private Tutor uses [Apple’s Standard EULA](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/) as its Terms of Use.
