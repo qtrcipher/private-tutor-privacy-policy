@@ -3,7 +3,7 @@ layout: policy
 title: Private Tutor Privacy Policy
 description: Choose the English or Arabic privacy policy for Private Tutor
 lang: en
-dir: ltr
+text_direction: ltr
 permalink: /
 ---
 

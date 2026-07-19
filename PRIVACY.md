@@ -3,7 +3,7 @@ layout: policy
 title: Private Tutor Privacy Policy
 description: Privacy Policy for the Private Tutor iOS app
 lang: en
-dir: ltr
+text_direction: ltr
 permalink: /en/
 ---
 

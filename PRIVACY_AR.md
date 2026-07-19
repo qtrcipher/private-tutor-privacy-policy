@@ -3,7 +3,7 @@ layout: policy
 title: سياسة الخصوصية لتطبيق Private Tutor
 description: سياسة الخصوصية لتطبيق Private Tutor على iOS
 lang: ar
-dir: rtl
+text_direction: rtl
 permalink: /ar/
 ---
 
