@@ -4,8 +4,14 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="description" content="{{ page.description | default: site.description }}">
-    <link rel="alternate" hreflang="en" href="{{ '/en/' | absolute_url }}">
-    <link rel="alternate" hreflang="ar" href="{{ '/ar/' | absolute_url }}">
+    {% assign english_path = '/en/' %}
+    {% assign arabic_path = '/ar/' %}
+    {% if page.section == 'support' %}
+      {% assign english_path = '/support/en/' %}
+      {% assign arabic_path = '/support/ar/' %}
+    {% endif %}
+    <link rel="alternate" hreflang="en" href="{{ english_path | absolute_url }}">
+    <link rel="alternate" hreflang="ar" href="{{ arabic_path | absolute_url }}">
     <link rel="alternate" hreflang="x-default" href="{{ '/' | absolute_url }}">
     <title>{{ page.title | default: site.title }}</title>
     <style>
@@ -103,8 +109,8 @@
   <body>
     <main>
       <nav aria-label="{% if page.lang == 'ar' %}اختيار اللغة{% else %}Language selector{% endif %}">
-        <a href="{{ '/en/' | relative_url }}" lang="en" dir="ltr" hreflang="en">English</a>
-        <a href="{{ '/ar/' | relative_url }}" lang="ar" dir="rtl" hreflang="ar">العربية</a>
+        <a href="{{ english_path | relative_url }}" lang="en" dir="ltr" hreflang="en">English</a>
+        <a href="{{ arabic_path | relative_url }}" lang="ar" dir="rtl" hreflang="ar">العربية</a>
       </nav>
       {{ content }}
       <footer>
