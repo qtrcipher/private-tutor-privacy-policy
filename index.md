@@ -1,28 +1,23 @@
 ---
 layout: policy
-title: Private Tutor Privacy Policy
-description: Choose the English or Arabic privacy policy for Private Tutor
-lang: en
-text_direction: ltr
+title: سياسة الخصوصية · Private Tutor Privacy Policy
+description: سياسة الخصوصية لتطبيق Private Tutor باللغتين العربية والإنجليزية
+lang: ar
+text_direction: rtl
+combined: true
 permalink: /
 ---
 
-# Private Tutor Privacy Policy
+<section id="arabic" class="policy-language" lang="ar" dir="rtl" markdown="1">
 
-Choose your language to read the privacy policy.
+{% assign arabic_policy = site.pages | where: "permalink", "/ar/" | first %}
+{{ arabic_policy.content | markdownify }}
 
-- [English Privacy Policy]({{ '/en/' | relative_url }})
-- [سياسة الخصوصية باللغة العربية]({{ '/ar/' | relative_url }})
+</section>
 
----
+<section id="english" class="policy-language" lang="en" dir="ltr" markdown="1">
 
-<div lang="ar" dir="rtl" markdown="1">
+{% assign english_policy = site.pages | where: "permalink", "/en/" | first %}
+{{ english_policy.content | markdownify }}
 
-# سياسة الخصوصية لتطبيق Private Tutor
-
-اختر اللغة لقراءة سياسة الخصوصية.
-
-- [سياسة الخصوصية باللغة العربية]({{ '/ar/' | relative_url }})
-- [Privacy Policy in English]({{ '/en/' | relative_url }})
-
-</div>
+</section>
