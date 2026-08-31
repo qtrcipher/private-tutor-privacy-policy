@@ -37,5 +37,5 @@ Read the [English Privacy Policy]({{ '/en/' | relative_url }}) or [Arabic Privac
 ## Contact
 
 **Email:** [hamam@gccapp.com](mailto:hamam@gccapp.com)  
-**Developer:** Hamam A. Alabdulla  
+**Developer:** Hamam Alabdulla  
 **Location:** Doha, Qatar

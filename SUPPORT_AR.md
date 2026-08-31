@@ -37,5 +37,5 @@ permalink: /support/ar/
 ## التواصل
 
 **البريد الإلكتروني:** <a dir="ltr" href="mailto:hamam@gccapp.com">hamam@gccapp.com</a>  
-**المطوّر:** Hamam A. Alabdulla  
+**المطوّر:** Hamam Alabdulla  
 **الموقع:** الدوحة، قطر

@@ -16,7 +16,7 @@ permalink: /ar/
 
 ## ١. الجهة المشغّلة للتطبيق
 
-يشغّل تطبيق Private Tutor **Hamam A. Alabdulla** في الدوحة، قطر. للاستفسارات أو الطلبات المتعلقة بالخصوصية، يرجى التواصل عبر البريد الإلكتروني: <a dir="ltr" href="mailto:hamam@gccapp.com">hamam@gccapp.com</a>.
+يشغّل تطبيق Private Tutor **Hamam Alabdulla** في الدوحة، قطر. للاستفسارات أو الطلبات المتعلقة بالخصوصية، يرجى التواصل عبر البريد الإلكتروني: <a dir="ltr" href="mailto:hamam@gccapp.com">hamam@gccapp.com</a>.
 
 ## ٢. المعلومات التي نجمعها
 
@@ -130,6 +130,6 @@ permalink: /ar/
 
 للاستفسارات أو الطلبات أو الشكاوى المتعلقة بالخصوصية:
 
-**Hamam A. Alabdulla**<br>
+**Hamam Alabdulla**<br>
 الدوحة، قطر<br>
 **البريد الإلكتروني:** <a dir="ltr" href="mailto:hamam@gccapp.com">hamam@gccapp.com</a>

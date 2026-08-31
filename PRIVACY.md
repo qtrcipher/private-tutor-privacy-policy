@@ -16,7 +16,7 @@ This Privacy Policy explains how **Private Tutor** (the “App,” bundle ID `co
 
 ## 1. Who operates the App
 
-Private Tutor is operated by **Hamam A. Alabdulla** in Doha, Qatar. For privacy questions or requests, email **[hamam@gccapp.com](mailto:hamam@gccapp.com)**.
+Private Tutor is operated by **Hamam Alabdulla** in Doha, Qatar. For privacy questions or requests, email **[hamam@gccapp.com](mailto:hamam@gccapp.com)**.
 
 ## 2. Information we collect
 
@@ -130,6 +130,6 @@ We may update this policy when the App, our service providers, or legal requirem
 
 For privacy questions, requests, or complaints:
 
-**Hamam A. Alabdulla**<br>
+**Hamam Alabdulla**<br>
 Doha, Qatar<br>
 **Email:** [hamam@gccapp.com](mailto:hamam@gccapp.com)
