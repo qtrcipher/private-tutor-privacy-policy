@@ -10,23 +10,23 @@ permalink: /en/
 # Privacy Policy for Private Tutor
 
 **Effective date:** July 19, 2026<br>
-**Last updated:** July 19, 2026
+**Last updated:** October 6, 2026
 
 This Privacy Policy explains how **Private Tutor** (the “App,” bundle ID `com.hamam.private-tutor`) collects, uses, discloses, and protects information. Private Tutor is an iOS marketplace that helps students find tutors in Gulf Cooperation Council countries.
 
 ## 1. Who operates the App
 
-Private Tutor is operated by **Hamam Alabdulla** in Doha, Qatar. For privacy questions or requests, email **[hamam@gccapp.com](mailto:hamam@gccapp.com)**.
+Private Tutor is operated by **Hamam Alabdulla** in Doha, Qatar. For privacy questions or requests, email **[hamam@gccapps.com](mailto:hamam@gccapps.com)**.
 
 ## 2. Information we collect
 
 ### Browsing and local information
 
-Students can browse tutor profiles without creating an account. The App may still collect analytics and diagnostic information described below. Favorites, search history, language preference, onboarding status, and similar settings may be stored locally on your device.
+Students can browse tutor profiles without creating an account. The App may still collect analytics and diagnostic information described below. Favorites, search history, language preference, onboarding status, and similar settings may be stored locally on your device. Reversible tutor blocks store the tutor’s public identifier and name only on your device; manage them in Settings → Blocked tutors. Blocking does not send a report. Browse caches are temporary; subscription caches are account-scoped and cleared when the account changes.
 
 ### Account and authentication information
 
-Tutor features require Sign in with Apple. When you sign in, Apple and Firebase Authentication provide or create:
+Tutor features and in-app contact actions require Sign in with Apple. Phone numbers entered by tutors are contact information, not SMS authentication. When you sign in, Apple and Firebase Authentication provide or create:
 
 - an Apple account identifier and Firebase user identifier;
 - your email address, which may be an Apple private-relay address, if Apple provides it;
@@ -51,7 +51,11 @@ We use Firebase Analytics and Firebase Crashlytics. Depending on how you use the
 - app opens, screen views, session duration, searches, filters, profile views, contact actions, subscription events, and feature usage; and
 - crash reports, stack traces, error details, performance context, and related diagnostic logs.
 
-We do not use this information for third-party advertising or cross-app tracking.
+Search analytics record search length rather than the search text. Events may contain pseudonymous tutor identifiers; Firebase also uses app-instance/device identifiers and coarse region information. Hashing an identifier does not necessarily make it anonymous. We do not use this information for third-party advertising or cross-app tracking.
+
+### Reports and moderation
+
+Reports contain the reported tutor identifier, reason, optional details, and receipt time. Reports are private and reviewed by Hamam at hamam@gccapps.com. Do not include sensitive personal information. Abuse controls store time-limited source-address hashes; raw addresses and reporter account identifiers are not stored in report records. Contact us at the same address for profile-removal requests.
 
 ## 3. How we use information
 
@@ -70,7 +74,9 @@ Where applicable law requires a legal basis, we process information as needed to
 
 ## 4. Public tutor profiles
 
-Active tutor profiles are visible to anyone using the App, including people who are not signed in. Public profile information may include the tutor’s name, phone number, location, subjects, teaching levels and format, spoken languages, rate, availability, biography, experience, project-help preference, ratings, and subscription badge.
+Active tutor profiles are visible to anyone using the App, including people who are not signed in. Public profile information may include the tutor’s name, city/country, subjects, teaching levels and format, spoken languages, rate, availability, biography, experience, project-help preference, ratings, and subscription badge.
+
+Phone numbers are retrieved separately through authorized contact actions. Complete tutor documents, device identifiers and purchase records are not publicly readable.
 
 Do not include information in a tutor profile that you do not want the public to see. Apple identifiers, Firebase identifiers, email addresses, device identifiers, and transaction records are not displayed as part of the public profile.
 
@@ -97,7 +103,9 @@ You can delete your account from the App’s Profile screen. Account deletion re
 
 Limited pseudonymized anti-abuse and webhook-deduplication records may remain after deletion. The deletion process removes the Firebase user ID, device ID, and transaction identifiers from those retained records. Aggregated analytics and diagnostic records may remain according to Firebase retention settings and provider obligations.
 
-Account deletion does **not** cancel an App Store subscription and does not automatically revoke Private Tutor under Sign in with Apple. Manage subscriptions in Apple’s App Store subscription settings. You may separately stop using your Apple ID with Private Tutor in Apple ID settings.
+In version 2.4, account deletion asks you to verify Sign in with Apple again and revokes Apple authorization before server cleanup. Reports about the deleted tutor are also removed. Account deletion does **not** cancel an App Store subscription; manage subscriptions in Apple’s App Store subscription settings.
+
+Reports are kept for up to 90 days and abuse-control address hashes for up to 24 hours, under the operator’s retention procedure.
 
 Apple retains purchase and subscription records under Apple’s own policies.
 
@@ -108,7 +116,7 @@ Depending on your location, you may have rights to access, correct, delete, rest
 - Review or correct tutor-profile information using the profile editing controls.
 - Hide or remove your public profile using the available profile controls or account deletion.
 - Delete your account using **Profile → Delete Account**.
-- Contact **[hamam@gccapp.com](mailto:hamam@gccapp.com)** for another privacy request.
+- Contact **[hamam@gccapps.com](mailto:hamam@gccapps.com)** for another privacy request.
 
 We may need to verify your identity before fulfilling a request. You may also have the right to complain to your local data-protection authority.
 
@@ -116,7 +124,7 @@ We may need to verify your identity before fulfilling a request. You may also ha
 
 We use safeguards designed to protect information, including encrypted network connections, Firebase Authentication, App Check, Firestore Security Rules, restricted backend access, server-side subscription verification, and data-minimized production logging. No service can guarantee absolute security.
 
-To report a suspected privacy or security problem, email **[hamam@gccapp.com](mailto:hamam@gccapp.com)**.
+To report a suspected privacy or security problem, email **[hamam@gccapps.com](mailto:hamam@gccapps.com)**.
 
 ## 10. Children
 
@@ -132,4 +140,4 @@ For privacy questions, requests, or complaints:
 
 **Hamam Alabdulla**<br>
 Doha, Qatar<br>
-**Email:** [hamam@gccapp.com](mailto:hamam@gccapp.com)
+**Email:** [hamam@gccapps.com](mailto:hamam@gccapps.com)
