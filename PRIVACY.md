@@ -10,7 +10,7 @@ permalink: /en/
 # Privacy Policy for Private Tutor
 
 **Effective date:** July 19, 2026<br>
-**Last updated:** October 6, 2026
+**Last updated:** December 28, 2026
 
 This Privacy Policy explains how **Private Tutor** (the “App,” bundle ID `com.hamam.private-tutor`) collects, uses, discloses, and protects information. Private Tutor is an iOS marketplace that helps students find tutors in Gulf Cooperation Council countries.
 
