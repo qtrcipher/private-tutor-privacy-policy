@@ -105,6 +105,8 @@ Limited pseudonymized anti-abuse and webhook-deduplication records may remain af
 
 In version 2.4, account deletion asks you to verify Sign in with Apple again and revokes Apple authorization before server cleanup. Reports about the deleted tutor are also removed. Account deletion does **not** cancel an App Store subscription; manage subscriptions in Apple’s App Store subscription settings.
 
+In 2.5, confirm your identity again with the same Apple Account to delete your account. Canceling or failing this check leaves your account intact. If Apple authorization cannot be revoked after a second attempt, we still delete your account and explain how to remove the app from Sign in with Apple in your Apple Account settings. Deleting your account does not cancel an App Store subscription.
+
 Reports are kept for up to 90 days and abuse-control address hashes for up to 24 hours, under the operator’s retention procedure.
 
 Apple retains purchase and subscription records under Apple’s own policies.
