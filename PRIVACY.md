@@ -10,7 +10,7 @@ permalink: /en/
 # Privacy Policy for Private Tutor
 
 **Effective date:** July 19, 2026<br>
-**Last updated:** December 28, 2026
+**Last updated:** December 29, 2026
 
 This Privacy Policy explains how **Private Tutor** (the “App,” bundle ID `com.hamam.private-tutor`) collects, uses, discloses, and protects information. Private Tutor is an iOS marketplace that helps students find tutors in Gulf Cooperation Council countries.
 
@@ -44,6 +44,14 @@ An identifier for your device vendor is also stored with the tutor profile to en
 The App and its backend process StoreKit product identifiers, subscription tier and status, transaction identifiers, original transaction identifiers, purchase and expiration dates, and Apple server notifications. Apple processes billing and payment-card details; we do not receive your full payment-card information.
 
 ### Analytics and diagnostics
+
+Version 2.4 enables analytics and crash reporting by default. Starting in 2.5, we ask everyone once on this device, including people who browse without signing in. Sharing is off until you choose Allow. We use usage events to understand which features people use and crash reports to diagnose and fix problems. If you choose Decline, you keep access to all free and paid features.
+
+If sharing was on in the previous version, Firebase may send previously saved crash reports and automatic startup signals before you answer, only on the first launch after updating. The app records no new usage events for sharing before you agree.
+
+You can change your choice anytime in Settings → Legal & Privacy → Analytics and crash reports. Switching off stops new collection for these purposes immediately. Data collected while sharing was allowed, including a crash report, may finish sending later, even the next time you open the app. Switching off does not erase data already sent.
+
+While sharing is off, a crash report may still be saved on your device. The app deletes it the next time you open the app, before enabling sharing. It will not send that report even if you later agree. This choice does not affect processing needed for sign-in, service security, subscriptions or tutor reports, including server logs and security alerts.
 
 We use Firebase Analytics and Firebase Crashlytics. Depending on how you use the App, these services may receive:
 
